@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Compradores</title>
+  <link rel="stylesheet" href="estilo/style.css">
+</head>
+<body>
+
+  <h2>📋 Lista de Compradores</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Nombre</th>
+        <th>Apellido</th>
+        <th>Pago</th>
+      </tr>
+    </thead>
+    <tbody id="tablaCompradores"></tbody>
+  </table>
+
+  <a href="rifas.html" class="btn-volver">Volver</a>
+
+  <script>
+    let ocupados = JSON.parse(localStorage.getItem("ocupados")) || [];
+    const tabla = document.getElementById("tablaCompradores");
+
+    ocupados.sort((a,b)=>a.num - b.num);
+
+    ocupados.forEach(r => {
+      const fila = document.createElement("tr");
+
+      fila.innerHTML = `
+        <td>${r.num}</td>
+        <td>${r.nombre}</td>
+        <td>${r.apellido}</td>
+        <td>${r.pago}</td>
+      `;
+
+      tabla.appendChild(fila);
+    });
+  </script>
+
+  <!-- 🔐 Modo administrador oculto -->
+  <script>
+    const PIN_SECRETO = "1234";  // <--- CAMBIA AQUÍ TU PIN
+
+    document.addEventListener("keydown", function(e) {
+
+      if (e.key === "e" || e.key === "E") {
+        
+        const pin = prompt("PIN de administrador:");
+        if (pin !== PIN_SECRETO) {
+          alert("PIN incorrecto ❌");
+          return;
+        }
+
+        const numero = prompt("Número que deseas volver a habilitar:");
+
+        if (!numero) return;
+
+        let ocupados = JSON.parse(localStorage.getItem("ocupados")) || [];
+
+        ocupados = ocupados.filter(r => r.num != numero);
+
+        localStorage.setItem("ocupados", JSON.stringify(ocupados));
+
+        alert(`Número ${numero} habilitado correctamente ✔`);
+        location.reload();
+      }
+    });
+  </script>
+
+</body>
+</html>

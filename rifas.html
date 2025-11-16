@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rifa Digital</title>
+  <link rel="stylesheet" href="estilo/style.css">
+</head>
+<body>
+
+  <!-- Banner animado -->
+  <div class="banner-animado">
+    🔥 ¡Últimos números disponibles! 🔥
+  </div>
+
+  <header class="app-header">
+    <h1>🎟 GRAN RIFA DE 800 MIL</h1>
+    <p class="precio">Valor por número: <strong>$10.000</strong></p>
+
+    <p class="fecha-rifa">📅 Sorteo: <strong>15 Diciembre 2025</strong></p>
+    <p class="loteria-rifa">🎰 Lotería: <strong>Valle Nocturna</strong></p>
+
+    <img src="./img/images.jpeg" alt="Premio" class="imagen-premio">
+
+    <a href="compradores.html" class="btn-ver-lista">📋 Ver Compradores</a>
+  </header>
+
+  <main>
+    <h2 class="titulo-numeros">Selecciona tu número</h2>
+    <div class="numeros" id="numeros"></div>
+  </main>
+
+  <!-- Modal estilo ticket animado -->
+  <div class="modal" id="modal">
+    <div class="modal-contenido ticket-animado">
+      <h3>🎟 Ticket Seleccionado</h3>
+      <p id="numSeleccionadoTexto"></p>
+
+      <input type="text" id="nombre" placeholder="Nombre">
+      <input type="text" id="apellido" placeholder="Apellido">
+
+      <select id="pago">
+        <option value="">Forma de pago</option>
+        <option value="Nequi">Nequi</option>
+        <option value="Efectivo">Efectivo</option>
+      </select>
+
+      <button id="guardar">Pagar y Aceptar</button>
+      <button class="cerrar" id="cerrar">Cancelar</button>
+    </div>
+  </div>
+
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+

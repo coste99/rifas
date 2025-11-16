@@ -1,0 +1,253 @@
+/* =======================================
+   ESTILO APP MÓVIL PREMIUM
+======================================== */
+
+/* Fuente moderna */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f3f6ff;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* Banner animado */
+.banner-animado {
+  background: linear-gradient(90deg, #ff3b3b, #ff9b00);
+  color: white;
+  padding: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  animation: mover 5s linear infinite;
+}
+
+@keyframes mover {
+  0% { letter-spacing: 1px; }
+  50% { letter-spacing: 3px; }
+  100% { letter-spacing: 1px; }
+}
+
+/* HEADER estilo card */
+.app-header {
+  background: white;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 20px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.precio strong {
+  color: #007bff;
+  font-size: 20px;
+}
+
+.fecha-rifa strong,
+.loteria-rifa strong {
+  color: #007bff;
+}
+
+/* Ticket premiun responsive */
+.imagen-premio {
+  width: 180px;
+  margin: 10px auto;
+  display: block;
+  border-radius: 15px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.2);
+}
+
+/* Botón */
+.btn-ver-lista {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 16px;
+  background: #007bff;
+  color: white;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.25s;
+}
+
+.btn-ver-lista:hover {
+  background: #0056b3;
+}
+
+/* Título bonito */
+.titulo-numeros {
+  font-size: 22px;
+  margin-top: 20px;
+  color: #333;
+}
+
+/* Numeración estilo app móvil */
+.numeros {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr); /* 0–23 en 4 filas aprox */
+  gap: 10px;
+  padding: 10px;
+  margin: auto;
+  max-width: 400px;
+}
+
+.numero {
+  padding: 12px;
+  background: white;
+  border-radius: 12px;
+  border: 2px solid #007bff;
+  font-size: 18px;
+  font-weight: bold;
+  transition: 0.25s;
+  cursor: pointer;
+}
+
+.numero:hover {
+  background: #007bff;
+  color: white;
+}
+
+/* Ocupado */
+.ocupado {
+  background: #bdbdbd;
+  border-color: #bdbdbd;
+  color: white;
+  cursor: not-allowed;
+}
+
+/* Modal estilo ticket */
+.modal {
+  position: fixed;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+}
+
+.ticket-animado {
+  animation: aparecerTicket .4s ease;
+}
+
+@keyframes aparecerTicket {
+  0% { transform: scale(0.5); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.modal-contenido {
+  background: white;
+  padding: 20px;
+  width: 90%;
+  max-width: 350px;
+  border-radius: 20px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.3);
+}
+
+input, select, button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  font-weight: bold;
+}
+
+.cerrar {
+  background: #ff3b3b;
+}
+.numeros {
+  display: grid;
+  grid-template-columns: repeat(24, 1fr); /* 24 columnas = 0 al 23 */
+  gap: 10px;
+  max-width: 100%;
+  margin: auto;
+  padding: 10px;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f5f7fa;
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+}
+
+h2 {
+  color: #007bff;
+  margin-bottom: 20px;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+table {
+  width: 95%;
+  max-width: 600px;
+  margin: auto;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+th {
+  background-color: #007bff;
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+  color: #333;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+tr:nth-child(even) {
+  background: #f2f7ff;
+}
+
+.btn-volver {
+  display: inline-block;
+  margin-top: 25px;
+  background: #007bff;
+  padding: 10px 18px;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.btn-volver:hover {
+  background: #0056b3;
+}
+
+.btn-eliminar {
+  background: #ff3b3b;
+  border: none;
+  padding: 6px 10px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-eliminar:hover {
+  background: #c82323;
+}
